@@ -1,0 +1,184 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="(주)금호엔티시 - 오시는길">
+  <title>(주)금호엔티시 - 오시는길</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="directions">
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="../index.html" class="header__logo">
+        <img src="../assets/images/logo.png" alt="(주)금호엔티시 로고">
+      </a>
+
+      <nav class="header__nav" id="nav">
+        <div class="header__drawer-head">
+          <img src="../assets/images/logo.png" alt="(주)금호엔티시" class="header__drawer-logo">
+          <button type="button" class="header__drawer-close" id="menuClose" aria-label="메뉴 닫기" data-i18n-attr="aria-label:menu.close">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M6 6l12 12M18 6L6 18"/>
+            </svg>
+          </button>
+        </div>
+        <ul class="header__menu">
+          <li class="header__item header__item--dropdown" id="aboutDropdown">
+            <button type="button" class="header__link header__link--dropdown" id="aboutDropdownBtn" aria-expanded="false" aria-haspopup="true" data-i18n="nav.about">
+              회사소개
+              <svg class="header__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="header__submenu" id="aboutSubmenu">
+              <li><a href="ceo.html" class="header__sublink" data-i18n="nav.about.ceo">CEO 인사말</a></li>
+              <li><a href="history.html" class="header__sublink" data-i18n="nav.about.history">연혁</a></li>
+              <li><a href="directions.html" class="header__sublink" data-i18n="nav.about.directions">오시는길</a></li>
+            </ul>
+          </li>
+          <li class="header__item header__item--dropdown" id="productsDropdown">
+            <button type="button" class="header__link header__link--dropdown" id="productsDropdownBtn" aria-expanded="false" aria-haspopup="true" data-i18n="nav.products">
+              제품소개
+              <svg class="header__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="header__submenu header__submenu--wide">
+              <li><a href="../products/milling.html" class="header__sublink" data-i18n="nav.products.milling">하드밀링&amp;소프트밀링</a></li>
+              <li><a href="../products/cam.html" class="header__sublink" data-i18n="nav.products.cam">캠퍼스&amp;캠 프로파일/저널</a></li>
+              <li><a href="../products/grinding.html" class="header__sublink" data-i18n="nav.products.grinding">고정밀 연삭 설비</a></li>
+              <li><a href="../products/centerless.html" class="header__sublink" data-i18n="nav.products.centerless">센타레스 연삭기</a></li>
+              <li><a href="../products/special.html" class="header__sublink" data-i18n="nav.products.special">기타 전용설비</a></li>
+            </ul>
+          </li>
+          <li><a href="../cases/index.html" class="header__link" data-i18n="nav.cases">설치사례</a></li>
+          <li><a href="../contact/index.html" class="header__link" data-i18n="nav.contact">고객센터</a></li>
+        </ul>
+        <div class="header__drawer-foot">
+          <button type="button" class="lang-switch lang-switch--drawer" id="langSwitchDrawer" aria-label="영어로 보기">EN</button>
+        </div>
+      </nav>
+
+      <div class="header__tools">
+        <button type="button" class="lang-switch" id="langSwitch" aria-label="영어로 보기">EN</button>
+        <button class="header__toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false" data-i18n-attr="aria-label:menu.open">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="about-hero">
+      <div class="about-hero__overlay" aria-hidden="true"></div>
+      <div class="container about-hero__inner">
+        <nav class="breadcrumb breadcrumb--hero" aria-label="breadcrumb">
+          <a href="../index.html" class="breadcrumb__home" aria-label="홈" data-i18n-attr="aria-label:breadcrumb.home">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M4 10.5L12 4l8 6.5V20a1 1 0 01-1 1h-5v-6H10v6H5a1 1 0 01-1-1v-9.5z"/>
+            </svg>
+          </a>
+          <span class="breadcrumb__sep" aria-hidden="true">&gt;</span>
+          <span class="breadcrumb__item" data-i18n="breadcrumb.about">About Us</span>
+          <span class="breadcrumb__sep" aria-hidden="true">&gt;</span>
+          <span class="breadcrumb__item breadcrumb__item--current" data-i18n="subpage.directions.title">오시는길</span>
+        </nav>
+        <p class="about-hero__label" data-i18n="breadcrumb.about">About Us</p>
+        <h1 class="about-hero__title" data-i18n="subpage.directions.title">오시는길</h1>
+      </div>
+    </section>
+
+    <div class="about-layout container">
+      <aside class="about-sidebar" id="aboutSidebar" aria-label="회사소개"></aside>
+      <div class="about-content">
+        <div class="directions">
+          <p class="directions__desc" data-i18n="subpage.directions.desc">(주)금호엔티시 본사로 방문해 주시면 친절히 안내해 드리겠습니다.</p>
+
+          <dl class="directions__info">
+            <div class="directions__info-row">
+              <dt data-i18n="footer.company">상호명</dt>
+              <dd>(주)금호엔티시</dd>
+            </div>
+            <div class="directions__info-row">
+              <dt data-i18n="footer.address">주소</dt>
+              <dd data-i18n="subpage.directions.address">대전광역시 유성구 탑립동 846-1번지(테크노 2로 297번지)</dd>
+            </div>
+            <div class="directions__info-row">
+              <dt data-i18n="footer.tel">전화</dt>
+              <dd><a href="tel:0426717700">042-671-7700</a></dd>
+            </div>
+            <div class="directions__info-row">
+              <dt data-i18n="footer.email">이메일</dt>
+              <dd><a href="mailto:kumho700@khntc.co.kr">kumho700@khntc.co.kr</a></dd>
+            </div>
+          </dl>
+
+          <div class="directions__map">
+            <iframe
+              title="(주)금호엔티시 위치"
+              data-i18n-attr="title:subpage.directions.mapTitle"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3210.7347196951187!2d127.40962727625637!3d36.415613089283504!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x356536479f876137%3A0xc3ca06c34a1edf10!2zKOyjvCnquIjtmLjsl5Tti7Dsi5w!5e0!3m2!1sko!2skr!4v1781849215084!5m2!1sko!2skr"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <img src="../assets/images/logo.png" alt="(주)금호엔티시" class="footer__logo">
+        <p class="footer__name">(주)금호엔티시</p>
+      </div>
+
+      <dl class="footer__info">
+        <div class="footer__info-row">
+          <dt data-i18n="footer.company">상호명</dt>
+          <dd>(주)금호엔티시</dd>
+        </div>
+        <div class="footer__info-row">
+          <dt data-i18n="footer.ceo">대표</dt>
+          <dd>정병용</dd>
+        </div>
+        <div class="footer__info-row">
+          <dt data-i18n="footer.bizno">사업자등록번호</dt>
+          <dd>314-81-75073</dd>
+        </div>
+        <div class="footer__info-row">
+          <dt data-i18n="footer.tel">전화</dt>
+          <dd><a href="tel:0426717700">042-671-7700</a></dd>
+        </div>
+        <div class="footer__info-row">
+          <dt data-i18n="footer.email">이메일</dt>
+          <dd><a href="mailto:kumho700@khntc.co.kr">kumho700@khntc.co.kr</a></dd>
+        </div>
+        <div class="footer__info-row">
+          <dt data-i18n="footer.address">주소</dt>
+          <dd>대전광역시 유성구 탑립동 846-1번지(테크노 2로 297번지)</dd>
+        </div>
+      </dl>
+
+      <nav class="footer__nav" aria-label="푸터 메뉴" data-i18n-attr="aria-label:footer.nav.label">
+        <a href="ceo.html" data-i18n="footer.nav.about">회사소개</a>
+        <a href="../index.html#products" data-i18n="footer.nav.products">제품소개</a>
+        <a href="history.html" data-i18n="footer.nav.history">연혁</a>
+        <a href="../index.html#notice" data-i18n="footer.nav.notice">공지사항</a>
+        <a href="../index.html#business" data-i18n="footer.nav.business">사업분야</a>
+        <a href="../index.html#customer" data-i18n="footer.nav.customer">고객사</a>
+      </nav>
+    </div>
+
+    <div class="container footer__bottom">
+      <p class="footer__copy">Copyright © (주)금호엔티시. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/about-pages.js"></script>
+</body>
+</html>

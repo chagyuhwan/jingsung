@@ -1,0 +1,575 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="(주)금호엔티시 - 자동차 부품 가공 분야 초정밀 연삭기 제조 전문 기업">
+  <title>(주)금호엔티시</title>
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="assets/images/logo.png" alt="(주)금호엔티시 로고">
+      </a>
+
+      <nav class="header__nav" id="nav">
+        <div class="header__drawer-head">
+          <img src="assets/images/logo.png" alt="(주)금호엔티시" class="header__drawer-logo">
+          <button type="button" class="header__drawer-close" id="menuClose" aria-label="메뉴 닫기" data-i18n-attr="aria-label:menu.close">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M6 6l12 12M18 6L6 18"/>
+            </svg>
+          </button>
+        </div>
+        <ul class="header__menu">
+          <li class="header__item header__item--dropdown" id="aboutDropdown">
+            <button type="button" class="header__link header__link--dropdown" id="aboutDropdownBtn" aria-expanded="false" aria-haspopup="true" data-i18n="nav.about">
+              회사소개
+              <svg class="header__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="header__submenu" id="aboutSubmenu">
+              <li><a href="about/ceo.html" class="header__sublink" data-i18n="nav.about.ceo">CEO 인사말</a></li>
+              <li><a href="about/history.html" class="header__sublink" data-i18n="nav.about.history">연혁</a></li>
+              <li><a href="about/directions.html" class="header__sublink" data-i18n="nav.about.directions">오시는길</a></li>
+            </ul>
+          </li>
+          <li class="header__item header__item--dropdown" id="productsDropdown">
+            <button type="button" class="header__link header__link--dropdown" id="productsDropdownBtn" aria-expanded="false" aria-haspopup="true" data-i18n="nav.products">
+              제품소개
+              <svg class="header__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="header__submenu header__submenu--wide">
+              <li><a href="products/milling.html" class="header__sublink" data-i18n="nav.products.milling">하드밀링&amp;소프트밀링</a></li>
+              <li><a href="products/cam.html" class="header__sublink" data-i18n="nav.products.cam">캠퍼스&amp;캠 프로파일/저널</a></li>
+              <li><a href="products/grinding.html" class="header__sublink" data-i18n="nav.products.grinding">고정밀 연삭 설비</a></li>
+              <li><a href="products/centerless.html" class="header__sublink" data-i18n="nav.products.centerless">센타레스 연삭기</a></li>
+              <li><a href="products/special.html" class="header__sublink" data-i18n="nav.products.special">기타 전용설비</a></li>
+            </ul>
+          </li>
+          <li><a href="cases/index.html" class="header__link" data-i18n="nav.cases">설치사례</a></li>
+          <li><a href="contact/index.html" class="header__link" data-i18n="nav.contact">고객센터</a></li>
+        </ul>
+        <div class="header__drawer-foot">
+          <button type="button" class="lang-switch lang-switch--drawer" id="langSwitchDrawer" aria-label="영어로 보기">EN</button>
+        </div>
+      </nav>
+
+      <div class="header__tools">
+        <button type="button" class="lang-switch" id="langSwitch" aria-label="영어로 보기">EN</button>
+        <button class="header__toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false" data-i18n-attr="aria-label:menu.open">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <h1 class="hero__title" data-i18n-html="hero.title">
+          초정밀 연삭기,<br>
+          <span>금호엔티시가 만듭니다</span>
+        </h1>
+        <p class="hero__desc" data-i18n-html="hero.desc">
+          (주)금호엔티시는 자동차 부품 가공 분야에 특화된<br>
+          초정밀 연삭기를 설계·제조하는 전문 기업입니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- Intro Section -->
+    <section class="section intro" id="about">
+      <div class="container">
+        <div class="intro__inner">
+          <div class="intro__visual">
+            <div class="intro__image">
+              <img src="assets/images/info.jpg" alt="(주)금호엔티시">
+            </div>
+          </div>
+
+          <div class="intro__content">
+            <span class="section__label">About Us</span>
+            <h2 class="section__title intro__title" data-i18n="intro.title">초정밀 연삭기 제조 전문 기업</h2>
+            <p class="intro__desc" data-i18n="intro.desc">
+              (주)금호엔티시는 자동차 부품 가공 공정에 필요한 초정밀 연삭기를
+              직접 설계·제조하는 전문 기업입니다. 앵귤라·복합·센타레스 연삭 등
+              고난도 공정에 맞춘 설비를 제공하며, 제작부터 설치·유지보수까지
+              책임집니다.
+            </p>
+
+            <ul class="intro__list">
+              <li>
+                <span class="intro__list-icon">01</span>
+                <div>
+                  <strong data-i18n="intro.item1.title">초정밀 연삭기 제조</strong>
+                  <p data-i18n="intro.item1.desc">앵귤라·복합·센타레스 등 초정밀 연삭기를 자체 설계·제조합니다.</p>
+                </div>
+              </li>
+              <li>
+                <span class="intro__list-icon">02</span>
+                <div>
+                  <strong data-i18n="intro.item2.title">맞춤형 연삭 설계</strong>
+                  <p data-i18n="intro.item2.desc">부품 공정과 치수 요구에 맞는 최적의 연삭 솔루션을 설계합니다.</p>
+                </div>
+              </li>
+              <li>
+                <span class="intro__list-icon">03</span>
+                <div>
+                  <strong data-i18n="intro.item3.title">설치 및 A/S</strong>
+                  <p data-i18n="intro.item3.desc">현장 설치부터 사후 유지보수까지 안정적으로 지원합니다.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section products" id="products">
+      <div class="container">
+        <div class="products__head">
+          <h2 class="products__title">PRODUCT<span class="products__dot" aria-hidden="true"></span></h2>
+          <a href="products/milling.html" class="products__more" aria-label="제품 더보기" data-i18n-attr="aria-label:products.more">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M12 5v14M5 12h14"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="products__grid">
+          <article class="product-item" id="product-milling">
+            <a href="products/milling.html" class="product-item__link">
+              <div class="product-item__image">
+                <img src="assets/images/hardmilling.png" alt="하드밀링&소프트밀링">
+              </div>
+              <div class="product-item__info">
+                <h3 class="product-item__name" data-i18n="product.milling.name">하드밀링&amp;소프트밀링</h3>
+                <p class="product-item__name-en" data-i18n="product.milling.nameEn">Hard Milling &amp; Soft Milling</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="product-item" id="product-cam">
+            <a href="products/cam.html" class="product-item__link">
+              <div class="product-item__image">
+                <img src="assets/images/camslot.png" alt="캠퍼스&캠 프로파일/저널">
+              </div>
+              <div class="product-item__info">
+                <h3 class="product-item__name" data-i18n="product.cam.name">캠퍼스&amp;캠 프로파일/저널</h3>
+                <p class="product-item__name-en" data-i18n="product.cam.nameEn">Cam Press &amp; Cam Profile/Journal</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="product-item" id="product-grinding">
+            <a href="products/grinding.html" class="product-item__link">
+              <div class="product-item__image">
+                <img src="assets/images/highprecision.jpg" alt="고정밀 연삭 설비">
+              </div>
+              <div class="product-item__info">
+                <h3 class="product-item__name" data-i18n="product.grinding.name">고정밀 연삭 설비</h3>
+                <p class="product-item__name-en" data-i18n="product.grinding.nameEn">High Precision Grinding Equipment</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="product-item" id="product-centerless">
+            <a href="products/centerless.html" class="product-item__link">
+              <div class="product-item__image">
+                <img src="assets/images/centerless.jpg" alt="센타레스 연삭기">
+              </div>
+              <div class="product-item__info">
+                <h3 class="product-item__name" data-i18n="product.centerless.name">센타레스 연삭기</h3>
+                <p class="product-item__name-en" data-i18n="product.centerless.nameEn">Centerless Grinder</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="product-item" id="product-special">
+            <a href="products/special.html" class="product-item__link">
+              <div class="product-item__image">
+                <img src="assets/images/leaktester.jpg" alt="기타 전용설비">
+              </div>
+              <div class="product-item__info">
+                <h3 class="product-item__name" data-i18n="product.special.name">기타 전용설비</h3>
+                <p class="product-item__name-en" data-i18n="product.special.nameEn">Other Special Purpose Equipment</p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Business Section -->
+    <section class="business" id="business">
+      <div class="business__bg" aria-hidden="true"></div>
+      <div class="container business__inner">
+        <div class="business__intro">
+          <span class="business__line"></span>
+          <h2 class="business__label">BUSINESS</h2>
+          <p class="business__headline" data-i18n="business.headline">초정밀 연삭기 제조</p>
+          <p class="business__desc" data-i18n-html="business.desc">
+            연삭기 연구개발부터 설계, 생산, 장비교육/AS까지<br>
+            전 과정을 직접 수행합니다.
+          </p>
+          <a href="#" class="business__more" aria-label="사업분야 더보기" data-i18n-attr="aria-label:business.more">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M12 5v14M5 12h14"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="business__visual">
+          <div class="business__pillars">
+            <div class="business__pillar">
+              <div class="business__circle">
+                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M18 46l8-28 10 14 10-20"/>
+                  <path d="M14 50h36"/>
+                  <rect x="22" y="18" width="20" height="14" rx="1"/>
+                </svg>
+              </div>
+              <span class="business__pillar-name" data-i18n="business.design">설계</span>
+            </div>
+
+            <span class="business__plus" aria-hidden="true">+</span>
+
+            <div class="business__pillar">
+              <div class="business__circle">
+                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="16" y="20" width="32" height="28" rx="2"/>
+                  <path d="M24 20V14h16v6"/>
+                  <path d="M22 32h20M22 38h14"/>
+                  <circle cx="42" cy="38" r="2"/>
+                </svg>
+              </div>
+              <span class="business__pillar-name" data-i18n="business.production">생산</span>
+            </div>
+
+            <span class="business__plus" aria-hidden="true">+</span>
+
+            <div class="business__pillar">
+              <div class="business__circle">
+                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="32" cy="24" r="8"/>
+                  <path d="M20 46c0-6.627 5.373-12 12-12s12 5.373 12 12"/>
+                  <path d="M38 22c3 0 6 2 7 5"/>
+                  <path d="M44 24v4l-3 2"/>
+                </svg>
+              </div>
+              <span class="business__pillar-name" data-i18n="business.management">관리</span>
+            </div>
+          </div>
+
+          <div class="business__flow">
+            <div class="business__flow-track">
+              <div class="business__flow-item">
+                <div class="business__flow-node"></div>
+                <span data-i18n="business.flow1">연구개발</span>
+              </div>
+              <div class="business__flow-item">
+                <div class="business__flow-node"></div>
+                <span data-i18n="business.flow2">장비생산</span>
+              </div>
+              <div class="business__flow-item">
+                <div class="business__flow-node"></div>
+                <span data-i18n="business.flow3">SW운영솔루션</span>
+              </div>
+              <div class="business__flow-item">
+                <div class="business__flow-node"></div>
+                <span data-i18n="business.flow4">교육</span>
+              </div>
+              <div class="business__flow-item">
+                <div class="business__flow-node"></div>
+                <span data-i18n="business.flow5">품질관리</span>
+              </div>
+              <div class="business__flow-item">
+                <div class="business__flow-node"></div>
+                <span data-i18n="business.flow6">AS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quality Certification Section -->
+    <section class="certification" id="certification">
+      <p class="certification__watermark" aria-hidden="true">KHNTC</p>
+      <div class="container certification__inner">
+        <header class="certification__header">
+          <div class="certification__title-block">
+            <h2 class="certification__title" data-i18n-html="cert.title">
+              QUALITY<br>CERTIFICATION<span class="certification__dot">.</span>
+            </h2>
+          </div>
+          <div class="certification__header-line" aria-hidden="true"></div>
+          <a href="about/history.html" class="certification__more" aria-label="인증 더보기" data-i18n-attr="aria-label:cert.more">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M12 5v14M5 12h14"/>
+            </svg>
+          </a>
+        </header>
+
+        <div class="certification__marquee" id="certMarquee">
+          <div class="certification__track" id="certTrack" role="list">
+            <button type="button" class="certification__item" role="listitem" data-cert-src="assets/images/certificates/1.png">
+              <img src="assets/images/certificates/1.png" alt="인증서 1" loading="lazy" onclick="openCertImage(this)">
+            </button>
+            <button type="button" class="certification__item" role="listitem" data-cert-src="assets/images/certificates/2.png">
+              <img src="assets/images/certificates/2.png" alt="인증서 2" loading="lazy" onclick="openCertImage(this)">
+            </button>
+            <button type="button" class="certification__item" role="listitem" data-cert-src="assets/images/certificates/3.png">
+              <img src="assets/images/certificates/3.png" alt="인증서 3" loading="lazy" onclick="openCertImage(this)">
+            </button>
+            <button type="button" class="certification__item" role="listitem" data-cert-src="assets/images/certificates/4.png">
+              <img src="assets/images/certificates/4.png" alt="인증서 4" loading="lazy" onclick="openCertImage(this)">
+            </button>
+            <button type="button" class="certification__item" role="listitem" data-cert-src="assets/images/certificates/5.png">
+              <img src="assets/images/certificates/5.png" alt="인증서 5" loading="lazy" onclick="openCertImage(this)">
+            </button>
+            <button type="button" class="certification__item" role="listitem" data-cert-src="assets/images/certificates/6.png">
+              <img src="assets/images/certificates/6.png" alt="인증서 6" loading="lazy" onclick="openCertImage(this)">
+            </button>
+            <button type="button" class="certification__item" role="listitem" data-cert-src="assets/images/certificates/7.png">
+              <img src="assets/images/certificates/7.png" alt="인증서 7" loading="lazy" onclick="openCertImage(this)">
+            </button>
+            <button type="button" class="certification__item" role="listitem" data-cert-src="assets/images/certificates/8.png">
+              <img src="assets/images/certificates/8.png" alt="인증서 8" loading="lazy" onclick="openCertImage(this)">
+            </button>
+            <button type="button" class="certification__item" role="listitem" data-cert-src="assets/images/certificates/9.png">
+              <img src="assets/images/certificates/9.png" alt="인증서 9" loading="lazy" onclick="openCertImage(this)">
+            </button>
+            <button type="button" class="certification__item" role="listitem" data-cert-src="assets/images/certificates/10.png">
+              <img src="assets/images/certificates/10.png" alt="인증서 10" loading="lazy" onclick="openCertImage(this)">
+            </button>
+            <button type="button" class="certification__item" role="listitem" data-cert-src="assets/images/certificates/11.png">
+              <img src="assets/images/certificates/11.png" alt="인증서 11" loading="lazy" onclick="openCertImage(this)">
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- History Section -->
+    <section class="history" id="history">
+      <div class="history__sidebar">
+        <h2 class="history__title">HISTORY<span class="history__dot" aria-hidden="true"></span></h2>
+        <p class="history__desc" data-i18n-html="history.desc">
+          끊임없는 도전과 노력으로<br>
+          계속 성장해 나가는 금호엔티시.
+        </p>
+        <a href="about/history.html" class="history__more" aria-label="연혁 더보기" data-i18n-attr="aria-label:history.more">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="history__main">
+        <div class="history__visual">
+          <div class="history__semi history__semi--left">
+            <img src="assets/images/info.jpg" alt="" id="historyImgLeft">
+          </div>
+          <div class="history__badge" id="historyBadge">
+            <strong id="historyYear">2005 ~</strong>
+            <span id="historyEvent">법인 설립</span>
+          </div>
+          <div class="history__semi history__semi--right">
+            <img src="assets/images/hero.jpg" alt="" id="historyImgRight">
+          </div>
+          <button type="button" class="history__arrow history__arrow--prev" id="historyPrev" aria-label="이전 연혁" data-i18n-attr="aria-label:history.prev">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M15 6l-6 6 6 6"/>
+            </svg>
+          </button>
+          <button type="button" class="history__arrow history__arrow--next" id="historyNext" aria-label="다음 연혁" data-i18n-attr="aria-label:history.next">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 6l6 6-6 6"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="history__carousel">
+          <div class="history__slides" id="historySlides">
+            <div class="history__slide is-active" data-year="2005 ~" data-event-key="history.event1" data-img-left="assets/images/info.jpg" data-img-right="assets/images/hero.jpg">
+              <div class="history__cards">
+                <div class="history__card">
+                  <ul class="history__list">
+                    <li><strong>2005.06</strong><span data-i18n="history.era1.e1">(주)금호엔티시 법인 설립</span></li>
+                    <li><strong>2008.10</strong><span data-i18n="history.era1.e2">CE 인증 획득 (센타레스 연삭기, 축단면 연삭기, 전장절단기 외)</span></li>
+                    <li><strong>2010.10</strong><span data-i18n="history.era1.e3">TRW Engine Valve components 독일 본사와 계약체결, 미국·독일·프랑스 등 세계 10개국 공장에 설비 납품 시작</span></li>
+                    <li><strong>2011.04</strong><span data-i18n="history.era1.e4">기술혁신형(INNO-Biz) 중소기업 등록 (제 R110501-00650 호)</span></li>
+                    <li><strong>2011.12</strong><span data-i18n="history.era1.e5">ISO 9001:2008 인증 획득 (CSR-Q-278)</span></li>
+                    <li><strong>2011.12</strong><span data-i18n="history.era1.e6">중국 Huaiji에 자동차용 엔진 밸브 생산 라인 수출</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="history__slide" data-year="2012 ~" data-event-key="history.event2" data-img-left="assets/images/business.jpg" data-img-right="assets/images/info.jpg">
+              <div class="history__cards">
+                <div class="history__card">
+                  <ul class="history__list">
+                    <li><strong>2012.05</strong><span data-i18n="history.era2.e1">(주)금호엔티시 본사 확장 이전 [대전 유성구 탑립동 846-1]</span></li>
+                    <li><strong>2012.10</strong><span data-i18n="history.era2.e2">일본 Nittan Valve에 자동차용 엔진 밸브 생산 라인 수출</span></li>
+                    <li><strong>2013.02</strong><span data-i18n="history.era2.e3">(주)금호엔티시 기업부설연구소 인정 (제 2013110634 호)</span></li>
+                    <li><strong>2013.08</strong><span data-i18n="history.era2.e4">KIBO 기술보증기금 선정 벤처기업 (제 20150109088 호)</span></li>
+                    <li><strong>2013.12</strong><span data-i18n="history.era2.e5">제 50회 무역의 날 - 오백만 불 수출의 탑 수상</span></li>
+                    <li><strong>2015.08</strong><span data-i18n="history.era2.e6">Federal-Mogul 중국 공장 BMW 자동차용 엔진 밸브 생산 라인 수출</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="history__slide" data-year="2016 ~" data-event-key="history.event3" data-img-left="assets/images/hero.jpg" data-img-right="assets/images/business.jpg">
+              <div class="history__cards">
+                <div class="history__card">
+                  <ul class="history__list">
+                    <li><strong>2016.04</strong><span data-i18n="history.era3.e1">Federa-Mogul 중국 공장 Volkswagen 자동차용 엔진 밸브 생산 라인 수출</span></li>
+                    <li><strong>2016.05</strong><span data-i18n="history.era3.e2">복합 연삭기 개발 및 시판</span></li>
+                    <li><strong>2016.06</strong><span data-i18n="history.era3.e3">(사)벤처기업협회 우수벤처기업 선정 (제 16-048 호)</span></li>
+                    <li><strong>2016.10</strong><span data-i18n="history.era3.e4">대전광역시 - 일백억 원 매출의 탑 수상</span></li>
+                    <li><strong>2016.10</strong><span data-i18n="history.era3.e5">대전광역시 - 대전시 유망 중소기업 선정 (제 2016-4 호)</span></li>
+                    <li><strong>2016.12</strong><span data-i18n="history.era3.e6">중국 Shinhan Beijing에 현대 자동차용 엔진 밸브생산 라인 수출</span></li>
+                    <li><strong>2017.12</strong><span data-i18n="history.era3.e7">CNC 수퍼피니싱기, CNC 캠 프로파일, 크랭크 프레스 개발 및 시판</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="history__slide" data-year="2018 ~" data-event-key="history.event4" data-img-left="assets/images/info.jpg" data-img-right="assets/images/business.jpg">
+              <div class="history__cards">
+                <div class="history__card">
+                  <ul class="history__list">
+                    <li><strong>2018.12</strong><span data-i18n="history.era4.e1">초정밀 앵귤라 연삭기 6대, 하드밀링 계약 3대 이래 AMS 납품</span></li>
+                    <li><strong>2019.08</strong><span data-i18n="history.era4.e2">대전 테크노파크 - 대전 스타기업 선정 (제 2019-02호)</span></li>
+                    <li><strong>2019.10</strong><span data-i18n="history.era4.e3">국가뿌리산업진흥센터 - 뿌리 기업 확인서 (19114-07171)</span></li>
+                    <li><strong>2020.01</strong><span data-i18n="history.era4.e4">중소벤처기업부 대전충남중소벤처기업청 - 수출유망중소기업 지정 (제 2019 대전충남 – 46 호)</span></li>
+                    <li><strong>2020</strong><span data-i18n="history.era4.e5">듀얼스핀들 연삭기 개발</span></li>
+                    <li><strong>2021</strong><span data-i18n="history.era4.e6">하드밀링 2세대 개발, 소프트밀링 개발</span></li>
+                    <li><strong>2022</strong><span data-i18n="history.era4.e7">커빅 커플링 연삭기 개발</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="history__pagination" id="historyPagination">
+            <button type="button" class="is-active" aria-label="1번 연혁"></button>
+            <button type="button" aria-label="2번 연혁"></button>
+            <button type="button" aria-label="3번 연혁"></button>
+            <button type="button" aria-label="4번 연혁"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notice Section -->
+    <section class="notice" id="notice">
+      <div class="notice__bg" aria-hidden="true"></div>
+      <div class="container notice__inner">
+        <h2 class="notice__title">NOTICE<span class="notice__dot" aria-hidden="true"></span></h2>
+        <ul class="notice__list" id="noticeList">
+          <li class="notice__loading" data-i18n="notice.loading">공지를 불러오는 중...</li>
+        </ul>
+        <a href="https://blog.naver.com/kumhontc" class="notice__more" id="noticeMore" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그 더보기" data-i18n-attr="aria-label:notice.more">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Customer Section -->
+    <section class="customer" id="customer">
+      <div class="customer__bg" aria-hidden="true"></div>
+      <div class="container customer__inner">
+        <h2 class="customer__title">CUSTOMER<span class="customer__dot" aria-hidden="true"></span></h2>
+        <p class="customer__desc" data-i18n-html="customer.desc">
+          국내외 완성차·부품 업체와 함께<br>
+          초정밀 연삭기 분야의 신뢰를 쌓아왔습니다.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <img src="assets/images/logo.png" alt="(주)금호엔티시" class="footer__logo">
+        <p class="footer__name">(주)금호엔티시</p>
+      </div>
+
+      <dl class="footer__info">
+        <div class="footer__info-row">
+          <dt data-i18n="footer.company">상호명</dt>
+          <dd>(주)금호엔티시</dd>
+        </div>
+        <div class="footer__info-row">
+          <dt data-i18n="footer.ceo">대표</dt>
+          <dd>정병용</dd>
+        </div>
+        <div class="footer__info-row">
+          <dt data-i18n="footer.bizno">사업자등록번호</dt>
+          <dd>314-81-75073</dd>
+        </div>
+        <div class="footer__info-row">
+          <dt data-i18n="footer.tel">전화</dt>
+          <dd><a href="tel:0426717700">042-671-7700</a></dd>
+        </div>
+        <div class="footer__info-row">
+          <dt data-i18n="footer.email">이메일</dt>
+          <dd><a href="mailto:kumho700@khntc.co.kr">kumho700@khntc.co.kr</a></dd>
+        </div>
+        <div class="footer__info-row">
+          <dt data-i18n="footer.address">주소</dt>
+          <dd>대전광역시 유성구 탑립동 846-1번지(테크노 2로 297번지)</dd>
+        </div>
+      </dl>
+
+      <nav class="footer__nav" aria-label="푸터 메뉴" data-i18n-attr="aria-label:footer.nav.label">
+        <a href="about/ceo.html" data-i18n="footer.nav.about">회사소개</a>
+        <a href="#products" data-i18n="footer.nav.products">제품소개</a>
+        <a href="#history" data-i18n="footer.nav.history">연혁</a>
+        <a href="#notice" data-i18n="footer.nav.notice">공지사항</a>
+        <a href="#business" data-i18n="footer.nav.business">사업분야</a>
+        <a href="#customer" data-i18n="footer.nav.customer">고객사</a>
+      </nav>
+    </div>
+
+    <div class="container footer__bottom">
+      <p class="footer__copy">Copyright © (주)금호엔티시. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <div class="cert-lightbox" id="certLightbox" aria-hidden="true">
+    <div class="cert-lightbox__backdrop" onclick="closeCertPreview()"></div>
+    <div class="cert-lightbox__dialog" role="dialog" aria-modal="true" aria-label="인증서 확대 보기" data-i18n-attr="aria-label:cert.lightbox">
+      <button type="button" class="cert-lightbox__close" onclick="closeCertPreview()" aria-label="닫기" data-i18n-attr="aria-label:cert.close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+      <img class="cert-lightbox__image" id="certLightboxImage" src="" alt="">
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/notice.js"></script>
+</body>
+</html>
