@@ -61,12 +61,17 @@
 
   // Scroll header style
   window.addEventListener('scroll', function () {
-    if (window.scrollY > 50) {
+    if (window.scrollY > 20) {
       header.classList.add('header--scrolled');
     } else {
       header.classList.remove('header--scrolled');
     }
-  });
+  }, { passive: true });
+
+  // Initial header state (home hero)
+  if (window.scrollY > 20) {
+    header.classList.add('header--scrolled');
+  }
 
   // Dropdown toggles
   dropdownItems.forEach(function (item) {
