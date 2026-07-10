@@ -7,25 +7,33 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent / "assets" / "images"
+HERO_DIR = ROOT / "hero"
 
 JPEG_RULES = {
-    "hero.jpg": 1920,
     "business.jpg": 1920,
     "banner.jpg": 1920,
-    "about_hero.jpg": 1920,
     "info.jpg": 1200,
     "highprecision.jpg": 1400,
     "centerless.jpg": 1400,
     "leaktester.jpg": 1400,
 }
 
+HERO_JPEG_RULES = {
+    "hero.jpg": 1920,
+    "about_hero.jpg": 1920,
+    "product_hero.jpg": 1920,
+    "cases_hero.jpg": 1920,
+    "contact_hero.jpg": 1920,
+}
+
 PNG_RULES = {
-    "product_hero.png": 1920,
-    "cases_hero.png": 1920,
-    "contact_hero.png": 1920,
     "hardmilling.png": 1200,
     "camslot.png": 1200,
     "logo.png": 400,
+}
+
+HERO_PNG_RULES = {
+    "notice_hero.png": 1920,
 }
 
 
@@ -78,6 +86,16 @@ def main() -> None:
         total_after += after
         print(f"JPEG {name}: {human_size(before)} -> {human_size(after)}")
 
+    for name, max_width in HERO_JPEG_RULES.items():
+        path = HERO_DIR / name
+        if not path.exists():
+            print(f"SKIP missing: hero/{name}")
+            continue
+        before, after = optimize_jpeg(path, max_width)
+        total_before += before
+        total_after += after
+        print(f"JPEG hero/{name}: {human_size(before)} -> {human_size(after)}")
+
     for name, max_width in PNG_RULES.items():
         path = ROOT / name
         if not path.exists():
@@ -87,6 +105,16 @@ def main() -> None:
         total_before += before
         total_after += after
         print(f"PNG  {name}: {human_size(before)} -> {human_size(after)}")
+
+    for name, max_width in HERO_PNG_RULES.items():
+        path = HERO_DIR / name
+        if not path.exists():
+            print(f"SKIP missing: hero/{name}")
+            continue
+        before, after = optimize_png(path, max_width)
+        total_before += before
+        total_after += after
+        print(f"PNG  hero/{name}: {human_size(before)} -> {human_size(after)}")
 
     print(f"TOTAL: {human_size(total_before)} -> {human_size(total_after)}")
 

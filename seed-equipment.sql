@@ -1,0 +1,2 @@
+-- Equipment items are managed via the admin panel.
+-- No seed data.

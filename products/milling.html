@@ -1,25 +1,39 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="(주)금호엔티시 - 하드밀링 (KHHM-IR/OR)">
-  <title>(주)금호엔티시 - 하드밀링 (KHHM-IR/OR)</title>
+  <meta name="description" content="(주)진성플랜트 - 하드밀링 (KHHM-IR/OR)">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="(주)진성플랜트">
+  <meta property="og:title" content="(주)진성플랜트 - 하드밀링 (KHHM-IR/OR)">
+  <meta property="og:description" content="(주)진성플랜트 - 하드밀링 (KHHM-IR/OR)">
+  <meta property="og:image" content="/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="(주)진성플랜트 - 하드밀링 (KHHM-IR/OR)">
+  <meta name="twitter:description" content="(주)진성플랜트 - 하드밀링 (KHHM-IR/OR)">
+  <meta name="twitter:image" content="/assets/images/og-image.png">
+  <title>(주)진성플랜트 - 하드밀링 (KHHM-IR/OR)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body data-page="milling">
   <header class="header" id="header">
     <div class="container header__inner">
       <a href="../index.html" class="header__logo">
-        <img src="../assets/images/logo.png" alt="(주)금호엔티시 로고">
+        <img src="../assets/images/logo.png" alt="(주)진성플랜트 로고">
       </a>
       <nav class="header__nav" id="nav">
         <div class="header__drawer-head">
-          <img src="../assets/images/logo.png" alt="(주)금호엔티시" class="header__drawer-logo">
+          <img src="../assets/images/logo.png" alt="(주)진성플랜트" class="header__drawer-logo">
           <button type="button" class="header__drawer-close" id="menuClose" aria-label="메뉴 닫기" data-i18n-attr="aria-label:menu.close">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
           </button>
@@ -35,20 +49,12 @@
               <li><a href="../about/directions.html" class="header__sublink" data-i18n="nav.about.directions">오시는길</a></li>
             </ul>
           </li>
-          <li class="header__item header__item--dropdown" id="productsDropdown">
-            <button type="button" class="header__link header__link--dropdown" id="productsDropdownBtn" aria-expanded="false" aria-haspopup="true" data-i18n="nav.products">제품소개
-              <svg class="header__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <ul class="header__submenu header__submenu--wide">
-              <li><a href="milling.html" class="header__sublink" data-i18n="nav.products.milling">하드밀링&amp;소프트밀링</a></li>
-              <li><a href="cam.html" class="header__sublink" data-i18n="nav.products.cam">캠퍼스&amp;캠 프로파일/저널</a></li>
-              <li><a href="grinding.html" class="header__sublink" data-i18n="nav.products.grinding">고정밀 연삭 설비</a></li>
-              <li><a href="centerless.html" class="header__sublink" data-i18n="nav.products.centerless">센타레스 연삭기</a></li>
-              <li><a href="special.html" class="header__sublink" data-i18n="nav.products.special">기타 전용설비</a></li>
-            </ul>
-          </li>
-          <li><a href="../cases/index.html" class="header__link" data-i18n="nav.cases">설치사례</a></li>
-          <li><a href="../contact/index.html" class="header__link" data-i18n="nav.contact">고객센터</a></li>
+          <li><a href="chemical.html" class="header__link" data-i18n="nav.chemical">화학 장치</a></li>
+          <li><a href="../cases/index.html" class="header__link" data-i18n="nav.cases">업체별시공실적</a></li>
+          <li><a href="environment.html" class="header__link" data-i18n="nav.environment">환경 설비</a></li>
+          <li><a href="cosmetic-food.html" class="header__link header__link--long" data-i18n="nav.cosmeticFood">화장품 및 식품 제조 설비</a></li>
+          <li><a href="../notice/index.html" class="header__link" data-i18n="nav.notice">공지사항</a></li>
+
         </ul>
         <div class="header__drawer-foot">
           <button type="button" class="lang-switch lang-switch--drawer" id="langSwitchDrawer" aria-label="영어로 보기">EN</button>
@@ -104,16 +110,17 @@
   <footer class="footer">
     <div class="container footer__top">
       <div class="footer__brand">
-        <img src="../assets/images/logo.png" alt="(주)금호엔티시" class="footer__logo">
-        <p class="footer__name">(주)금호엔티시</p>
+        <img src="../assets/images/logo.png" alt="(주)진성플랜트" class="footer__logo">
+        <p class="footer__name">(주)진성플랜트</p>
       </div>
       <dl class="footer__info">
-        <div class="footer__info-row"><dt data-i18n="footer.company">상호명</dt><dd>(주)금호엔티시</dd></div>
-        <div class="footer__info-row"><dt data-i18n="footer.ceo">대표</dt><dd>정병용</dd></div>
-        <div class="footer__info-row"><dt data-i18n="footer.bizno">사업자등록번호</dt><dd>314-81-75073</dd></div>
-        <div class="footer__info-row"><dt data-i18n="footer.tel">전화</dt><dd><a href="tel:0426717700">042-671-7700</a></dd></div>
-        <div class="footer__info-row"><dt data-i18n="footer.email">이메일</dt><dd><a href="mailto:kumho700@khntc.co.kr">kumho700@khntc.co.kr</a></dd></div>
-        <div class="footer__info-row"><dt data-i18n="footer.address">주소</dt><dd>대전광역시 유성구 탑립동 846-1번지(테크노 2로 297번지)</dd></div>
+        <div class="footer__info-row"><dt data-i18n="footer.company">상호명</dt><dd>(주)진성플랜트</dd></div>
+        <div class="footer__info-row"><dt data-i18n="footer.ceo">대표</dt><dd>이상무</dd></div>
+        <div class="footer__info-row"><dt data-i18n="footer.bizno">사업자등록번호</dt><dd>134-81-96661</dd></div>
+        <div class="footer__info-row"><dt data-i18n="footer.tel">전화</dt><dd><a href="tel:0314330009">031-433-0009</a></dd></div>
+        <div class="footer__info-row"><dt data-i18n="footer.mobile">휴대전화</dt><dd><a href="tel:01086240798">010-8624-0798</a></dd></div>
+        <div class="footer__info-row"><dt data-i18n="footer.email">이메일</dt><dd><a href="mailto:ke0009@hanmail.net">ke0009@hanmail.net</a></dd></div>
+        <div class="footer__info-row"><dt data-i18n="footer.address">주소</dt><dd>경기도 시흥시 경기과기대로 134,3라328(정왕동)</dd></div>
       </dl>
       <nav class="footer__nav" aria-label="푸터 메뉴" data-i18n-attr="aria-label:footer.nav.label">
         <a href="../about/ceo.html" data-i18n="footer.nav.about">회사소개</a>
@@ -125,9 +132,10 @@
       </nav>
     </div>
     <div class="container footer__bottom">
-      <p class="footer__copy">Copyright © (주)금호엔티시. All Rights Reserved.</p>
+      <p class="footer__copy">Copyright © (주)진성플랜트. All Rights Reserved.</p>
     </div>
   </footer>
+  <script src="../js/console-brand.js"></script>
   <script src="../js/i18n.js"></script>
   <script src="../js/main.js"></script>
   <script src="../js/product-pages.js"></script>

@@ -20,7 +20,7 @@
     noticeList.innerHTML = posts.map(function (post) {
       return (
         '<li class="notice__item">' +
-          '<a href="' + escapeHtml(post.url) + '" target="_blank" rel="noopener noreferrer" class="notice__link">' +
+          '<a href="' + escapeHtml(post.url) + '" class="notice__link">' +
             '<span class="notice__subject">' + escapeHtml(post.title) + '</span>' +
             '<time class="notice__date" datetime="' + escapeHtml(post.date) + '">' + escapeHtml(post.date) + '</time>' +
           '</a>' +
@@ -34,13 +34,16 @@
     noticeList.innerHTML = '<li class="notice__empty">' + errorMsg + '</li>';
   }
 
-  fetch('/api/notices')
+  fetch('/api/notices?limit=5')
     .then(function (response) {
+      if (!response.ok) throw new Error('load failed');
       return response.json();
     })
     .then(function (data) {
-      if (noticeMore && data.blogUrl) {
-        noticeMore.href = data.blogUrl;
+      if (noticeMore && data.boardUrl) {
+        noticeMore.href = data.boardUrl;
+        noticeMore.removeAttribute('target');
+        noticeMore.removeAttribute('rel');
       }
       renderPosts(data.posts || []);
     })

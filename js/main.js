@@ -6,9 +6,7 @@
   const navLinks = document.querySelectorAll('.header__link[href], .header__sublink');
   const dropdownItems = document.querySelectorAll('.header__item--dropdown');
   const aboutDropdownBtn = document.getElementById('aboutDropdownBtn');
-  const productsDropdownBtn = document.getElementById('productsDropdownBtn');
   const aboutSectionIds = ['about', 'history'];
-  const productSectionIds = ['products', 'product-milling', 'product-cam', 'product-grinding', 'product-centerless', 'product-special'];
 
   function closeDropdown(item) {
     if (!item) return;
@@ -175,7 +173,6 @@
 
     navLinks.forEach(function (l) { l.classList.remove('active'); });
     if (aboutDropdownBtn) aboutDropdownBtn.classList.remove('active');
-    if (productsDropdownBtn) productsDropdownBtn.classList.remove('active');
 
     if (!activeId) return;
 
@@ -189,10 +186,6 @@
     if (activeId === 'history') {
       var historyNavLink = document.querySelector('.header__sublink[href="about/history.html"]');
       if (historyNavLink) historyNavLink.classList.add('active');
-    }
-
-    if (productSectionIds.indexOf(activeId) !== -1 && productsDropdownBtn) {
-      productsDropdownBtn.classList.add('active');
     }
   }
 

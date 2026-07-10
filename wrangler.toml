@@ -1,0 +1,22 @@
+name = "jinsungplant"
+compatibility_date = "2024-09-23"
+pages_build_output_dir = "dist"
+
+# Cloudflare account: rla_tjd_tn@daum.net
+# CLOUDFLARE_ACCOUNT_ID=61327043031447aa4a8a00ae8de27e28
+
+[[d1_databases]]
+binding = "DB"
+database_name = "jinsungplant-db"
+database_id = "24f70cbf-4138-4194-bf53-68a4e807b77c"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "jinsungplant-images"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "9b788e122a154b9dae1627e64abad9d5"
+preview_id = "32dc97f483d241559252f5cf158b7829"
+
+[vars]

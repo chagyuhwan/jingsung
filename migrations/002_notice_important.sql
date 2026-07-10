@@ -1,0 +1,1 @@
+ALTER TABLE notice_posts ADD COLUMN is_important INTEGER NOT NULL DEFAULT 0;
